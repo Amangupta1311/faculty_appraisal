@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment / secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Node / Vite / React
+node_modules/
+dist/
+.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Build artifacts
+*.egg-info/
+build/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
